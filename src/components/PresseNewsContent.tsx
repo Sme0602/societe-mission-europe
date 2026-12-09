@@ -7,6 +7,17 @@ import type { Newsletter } from "@/lib/types/database";
 const pressArticles = [
   {
     title:
+      "Entreprises à impact : l’Union européenne à la recherche d’un cadre commun",
+    source: "Institut Veblen",
+    date: "2026-11-12",
+    url: "https://www.veblen-institute.org/Entreprises-a-impact-l-Union-europeenne-a-la-recherche-un-cadre-commun.html",
+    image: null,
+    sourceLogo: null,
+    excerpt:
+      "Note de Sarah Vandenbroucke sur l’étude de la Commission européenne « Impact-driven businesses in the EU: State of play and future prospects » (DG GROW, 2026). Première cartographie des entreprises à impact en Europe, définition opérationnelle proposée et perspectives d’un cadre de référence commun.",
+  },
+  {
+    title:
       "IA et intérêt général : « Et si Mistral AI devenait la première grande entreprise numérique à mission ? »",
     source: "Les Echos",
     date: "2026-09-28",

@@ -234,40 +234,48 @@ export default function HomeContent() {
         </div>
       </section>
 
-      {/* Événement à venir — bandeau */}
-      <section className="bg-navy-800 text-white">
-        <Link href="/evenements" className="block group">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 md:py-6">
-            <div className="flex flex-col md:flex-row items-start md:items-center gap-4 md:gap-8">
-              <div className="flex items-center gap-3 shrink-0">
+      {/* Soutien Xavier Bertrand — bandeau vidéo */}
+      <section className="bg-gradient-to-r from-navy-800 to-navy-900 text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-10">
+          <div className="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-10">
+            <div className="flex-1">
+              <div className="flex items-center gap-3 mb-3">
                 <span className="inline-flex items-center gap-2 px-3 py-1 bg-rose-600 rounded-full text-xs font-bold uppercase tracking-wider">
-                  <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
-                  {t("Prochain événement", "Next event")}
+                  {t("Soutien politique", "Political support")}
                 </span>
-                <span className="text-beige-200 text-sm font-medium">
-                  20 nov. 2026
-                </span>
+                <span className="text-beige-300 text-sm">Mission Day · 3 nov. 2026</span>
               </div>
-              <div className="flex-1 min-w-0">
-                <p className="text-white font-semibold text-sm md:text-base truncate">
-                  Research Seminar — {t(
-                    "Sociétés à Mission en France : résultats de recherche et questions ouvertes",
-                    "Sociétés à Mission in France: Research insights and open questions"
-                  )}
-                </p>
-                <p className="text-beige-300 text-xs md:text-sm mt-0.5">
-                  Mines Paris – PSL · {t("Hybride (présentiel & en ligne)", "Hybrid (on site & online)")}
-                </p>
-              </div>
-              <span className="inline-flex items-center gap-1 text-rose-300 text-sm font-semibold shrink-0 group-hover:text-rose-200 group-hover:gap-2 transition-all">
-                {t("En savoir plus", "Learn more")}
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                </svg>
-              </span>
+              <p className="text-lg md:text-xl font-bold leading-snug mb-2">
+                {t(
+                  "Xavier Bertrand, président de la Région Hauts-de-France, explique pourquoi il soutient Société à Mission Europe",
+                  "Xavier Bertrand, President of the Hauts-de-France Region, explains why he supports Société à Mission Europe"
+                )}
+              </p>
+              <p className="text-beige-300 text-sm leading-relaxed">
+                {t(
+                  "« Je crois aux entreprises à mission, celles qui donnent un sens aux choses. »",
+                  "'I believe in purpose-driven companies, those that give meaning to things.'"
+                )}
+              </p>
             </div>
+            <a
+              href="https://www.linkedin.com/posts/retour-sur-le-mission-day-de-la-communaut%C3%A9-ugcPost-7529568406606376960-namc"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shrink-0 flex items-center gap-4 px-6 py-4 bg-white/10 backdrop-blur rounded-xl border border-white/20 hover:bg-white/20 transition-all group"
+            >
+              <div className="w-14 h-14 bg-rose-600 rounded-full flex items-center justify-center group-hover:bg-rose-500 transition-colors shadow-lg">
+                <svg className="w-6 h-6 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+              </div>
+              <div>
+                <p className="font-bold text-white text-sm">{t("Voir la vidéo", "Watch the video")}</p>
+                <p className="text-beige-300 text-xs mt-0.5">LinkedIn</p>
+              </div>
+            </a>
           </div>
-        </Link>
+        </div>
       </section>
 
       {/* Le projet en bref */}

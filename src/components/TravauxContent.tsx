@@ -322,6 +322,90 @@ export default function TravauxContent() {
           </p>
 
           <div className="space-y-6">
+            {/* Article Veblen — Novembre 2026 */}
+            <div className="bg-white rounded-card border border-beige-200 shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300">
+              <div className="p-6 md:p-8">
+                <div className="flex flex-wrap items-center gap-3 mb-3">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-navy-100 text-navy-700 rounded-full text-sm font-bold">
+                    <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                    {t("Chronique", "Commentary")}
+                  </span>
+                  <span className="text-xs text-navy-500">{t("Novembre 2026", "November 2026")}</span>
+                </div>
+                <h3 className="text-lg md:text-xl font-bold text-navy-800 mb-3 leading-tight">
+                  {t(
+                    "Entreprises à impact : l’Union européenne à la recherche d’un cadre commun",
+                    "Impact-driven businesses: the European Union in search of a common framework"
+                  )}
+                </h3>
+                <p className="text-navy-700 text-sm leading-relaxed mb-4">
+                  {t(
+                    "Note sur l’étude de la Commission européenne « Impact-driven businesses in the EU: State of play and future prospects » (DG GROW, 2026). L’article analyse la première cartographie européenne des entreprises à impact, la définition opérationnelle proposée et les perspectives d’un cadre de référence commun.",
+                    "Commentary on the European Commission study 'Impact-driven businesses in the EU: State of play and future prospects' (DG GROW, 2026). The article analyses the first European mapping of impact-driven businesses, the proposed operational definition, and the prospects for a common reference framework."
+                  )}
+                </p>
+                <div className="flex flex-wrap items-center gap-4 text-sm text-navy-600">
+                  <div className="flex items-center gap-2">
+                    <svg className="w-4 h-4 text-navy-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                    </svg>
+                    Sarah Vandenbroucke
+                  </div>
+                  <span className="text-navy-400">&mdash;</span>
+                  <span className="text-navy-500 italic">
+                    {t("Coordinatrice du projet Société à Mission Europe", "Coordinator of the Société à Mission Europe project")}
+                  </span>
+                </div>
+                <div className="mt-3 flex items-center justify-between">
+                  <div className="text-sm text-navy-600">
+                    <a href="https://www.veblen-institute.org/Entreprises-a-impact-l-Union-europeenne-a-la-recherche-un-cadre-commun.html" target="_blank" rel="noopener noreferrer" className="font-medium text-navy-700 hover:text-rose-600 transition-colors underline underline-offset-2">Institut Veblen</a> &mdash; {t("12 novembre 2026", "12 November 2026")}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Article Les Echos — Septembre 2026 */}
+            <div className="bg-white rounded-card border border-beige-200 shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300">
+              <div className="p-6 md:p-8">
+                <div className="flex flex-wrap items-center gap-3 mb-3">
+                  <span className="inline-flex items-center gap-1.5 px-3 py-1 bg-navy-100 text-navy-700 rounded-full text-sm font-bold">
+                    <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z" />
+                    </svg>
+                    {t("Tribune", "Op-ed")}
+                  </span>
+                  <span className="text-xs text-navy-500">{t("Septembre 2026", "September 2026")}</span>
+                </div>
+                <h3 className="text-lg md:text-xl font-bold text-navy-800 mb-3 leading-tight">
+                  {t(
+                    "IA et intérêt général : « Et si Mistral AI devenait la première grande entreprise numérique à mission ? »",
+                    "AI and the public interest: 'What if Mistral AI became the first major digital purpose-driven company?'"
+                  )}
+                </h3>
+                <p className="text-navy-700 text-sm leading-relaxed mb-4">
+                  {t(
+                    "Alors que Bruxelles peine à encadrer l’intelligence artificielle par la loi, six spécialistes du droit et de la gouvernance proposent une solution venue du droit français des entreprises : la société à mission. Une tribune collective qui interroge la responsabilité des entreprises du numérique face à l’intérêt général.",
+                    "While Brussels struggles to regulate artificial intelligence through law, six specialists in law and governance propose a solution from French corporate law: the purpose-driven company. A collective op-ed that questions the responsibility of digital companies towards the public interest."
+                  )}
+                </p>
+                <div className="flex flex-wrap items-center gap-4 text-sm text-navy-600">
+                  <div className="flex items-center gap-2">
+                    <svg className="w-4 h-4 text-navy-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                    {t("Tribune collective", "Collective op-ed")}
+                  </div>
+                </div>
+                <div className="mt-3 flex items-center justify-between">
+                  <div className="text-sm text-navy-600">
+                    <a href="https://www.lesechos.fr/idees-debats/cercle/ia-et-interet-general-et-si-mistral-ai-devenait-la-premiere-grande-entreprise-numerique-a-mission-2253861" target="_blank" rel="noopener noreferrer" className="font-medium text-navy-700 hover:text-rose-600 transition-colors underline underline-offset-2">Les Echos</a> &mdash; {t("28 septembre 2026", "28 September 2026")}
+                  </div>
+                </div>
+              </div>
+            </div>
+
             <div className="bg-white rounded-card border border-beige-200 shadow-sm overflow-hidden hover:shadow-lg transition-shadow duration-300">
               <div className="grid md:grid-cols-[1fr_200px]">
                 <div className="p-6 md:p-8">

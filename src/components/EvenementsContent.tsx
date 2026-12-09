@@ -38,84 +38,8 @@ export default function EvenementsContent() {
         </div>
       </section>
 
-      {/* Événement à venir */}
-      <section className="py-16 md:py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-2xl font-bold text-navy-800 mb-2">
-            {t("Événement à venir", "Upcoming Event")}
-          </h2>
-          <div className="tricolor-separator mb-8" />
-
-          <div className="space-y-8">
-            {/* Research Seminar — 20 novembre 2026 */}
-            <div className="bg-gradient-to-r from-navy-50 to-rose-50 rounded-card border-2 border-rose-200 shadow-md overflow-hidden">
-              <div className="p-8 md:p-10">
-                <div className="flex flex-wrap items-center gap-3 mb-4">
-                  <span className="inline-flex items-center gap-2 px-3 py-1 bg-rose-600 text-white rounded-full text-sm font-bold">
-                    <span className="w-2 h-2 bg-white rounded-full animate-pulse" />
-                    {t("À venir", "Upcoming")}
-                  </span>
-                  <span className="inline-flex items-center gap-2 px-3 py-1 bg-navy-100 text-navy-800 rounded-full text-sm font-medium">
-                    {t("Séminaire", "Seminar")}
-                  </span>
-                  <span className="text-sm text-navy-700 font-medium">
-                    {t("20 novembre 2026 · 10h–12h", "20 November 2026 · 10:00 AM–12:00 PM")}
-                  </span>
-                </div>
-                <h3 className="text-xl md:text-2xl font-bold text-navy-800 mb-1">
-                  Research Seminar — Société à Mission Europe
-                </h3>
-                <p className="text-base font-semibold text-rose-600 mb-4 italic">
-                  {t(
-                    "Sociétés à Mission en France : résultats de recherche et questions ouvertes",
-                    "Sociétés à Mission in France: Research insights and open questions"
-                  )}
-                </p>
-                <p className="text-navy-700 leading-relaxed mb-6">
-                  {t(
-                    "Séminaire de recherche organisé en collaboration entre la Chaire « Théorie de l'entreprise. Modèles de gouvernance et création collective » (Mines Paris – PSL) et Société à Mission Europe. Kevin Levillain et Blanche Segrestin présenteront l'état de leurs recherches sur le fonctionnement des sociétés à mission, leurs effets et les conditions de leur efficacité.",
-                    "Research seminar organised in collaboration between the Chair 'Theory of the Firm. Governance Models and Collective Creation' (Mines Paris – PSL) and Société à Mission Europe. Kevin Levillain and Blanche Segrestin will present the current state of their research on how sociétés à mission operate, their effects, and the conditions under which they are effective."
-                  )}
-                </p>
-                <div className="flex flex-wrap gap-4 text-navy-700 text-sm mb-6">
-                  <div className="flex items-center gap-2">
-                    <svg className="w-5 h-5 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                    </svg>
-                    {t(
-                      "Mines Paris – PSL · Salle L312 · 60 bd Saint-Michel, 75006 Paris",
-                      "Mines Paris – PSL · Room L312 · 60 bd Saint-Michel, 75006 Paris"
-                    )}
-                  </div>
-                  <div className="flex items-center gap-2">
-                    <svg className="w-5 h-5 text-rose-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                    </svg>
-                    {t("Hybride : présentiel & en ligne (Teams)", "Hybrid: on site & online (Teams)")}
-                  </div>
-                </div>
-                <div className="flex flex-wrap gap-3">
-                  <a
-                    href="/documents/invitation-seminar-20-nov-2026.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-5 py-2.5 bg-rose-600 text-white font-semibold text-sm rounded-lg hover:bg-rose-700 transition-colors"
-                  >
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                    </svg>
-                    {t("Télécharger l'invitation (PDF)", "Download invitation (PDF)")}
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Événements passés */}
-      <section className="py-16 md:py-24 bg-beige-50">
+      <section className="py-16 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-bold text-navy-800 mb-2">
             {t("Événements passés", "Past Events")}
@@ -123,6 +47,165 @@ export default function EvenementsContent() {
           <div className="tricolor-separator mb-8" />
 
           <div className="space-y-8">
+            {/* Research Seminar — 20 novembre 2026 */}
+            <div className="bg-white rounded-card border border-beige-200 shadow-sm overflow-hidden">
+              <div className="grid lg:grid-cols-2">
+                <div className="relative h-64 lg:h-auto">
+                  <Image
+                    src="/images/evenements/seminar-mines-paris-nov-2026.jpg"
+                    alt={t(
+                      "L’équipe devant Mines Paris – PSL lors du Research Seminar, 20 novembre 2026",
+                      "The team in front of Mines Paris – PSL at the Research Seminar, 20 November 2026"
+                    )}
+                    fill
+                    className="object-cover"
+                  />
+                </div>
+                <div className="p-8 md:p-10">
+                  <div className="flex flex-wrap items-center gap-3 mb-4">
+                    <span className="inline-flex items-center gap-2 px-3 py-1 bg-navy-50 text-navy-600 rounded-full text-sm font-medium">
+                      <span className="w-2 h-2 bg-navy-500 rounded-full" />
+                      {t("Séminaire", "Seminar")}
+                    </span>
+                    <span className="text-xs text-navy-700">
+                      {t("20 novembre 2026", "20 November 2026")}
+                    </span>
+                  </div>
+                  <h3 className="text-xl md:text-2xl font-bold text-navy-800 mb-1">
+                    Research Seminar — Société à Mission Europe
+                  </h3>
+                  <p className="text-base font-semibold text-rose-600 mb-4 italic">
+                    {t(
+                      "Sociétés à Mission en France : résultats de recherche et questions ouvertes",
+                      "Sociétés à Mission in France: Research insights and open questions"
+                    )}
+                  </p>
+                  <p className="text-navy-700 leading-relaxed mb-6">
+                    {t(
+                      "Séminaire de recherche organisé en collaboration avec la Chaire « Théorie de l’entreprise. Modèles de gouvernance et création collective » (Mines Paris – PSL). Kevin Levillain et Blanche Segrestin ont présenté l’état de leurs recherches sur le fonctionnement des sociétés à mission, leurs effets et les conditions de leur efficacité.",
+                      "Research seminar organised in collaboration with the Chair ‘Theory of the Firm. Governance Models and Collective Creation’ (Mines Paris – PSL). Kevin Levillain and Blanche Segrestin presented the current state of their research on how sociétés à mission operate, their effects, and the conditions under which they are effective."
+                    )}
+                  </p>
+                  <div className="flex flex-wrap gap-3">
+                    <a
+                      href="/documents/seminar-recap-mines-paris-nov-2026.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-4 py-2 bg-navy-800 text-white font-semibold text-sm rounded-lg hover:bg-navy-900 transition-colors"
+                    >
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                      </svg>
+                      {t("Récapitulatif du séminaire (PDF)", "Seminar recap (PDF)")}
+                    </a>
+                    <a
+                      href="https://www.linkedin.com/posts/soci%C3%A9t%C3%A9-%C3%A0-mission-europe_last-friday-the-european-research-group-activity-7531292296638742529-ZNZA"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-4 py-2 bg-[#0A66C2] text-white font-semibold text-sm rounded-lg hover:bg-[#004182] transition-colors"
+                    >
+                      <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                      </svg>
+                      {t("Voir le post LinkedIn", "See the LinkedIn post")}
+                    </a>
+                    <a
+                      href="/documents/invitation-seminar-20-nov-2026.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 px-4 py-2 border border-navy-200 text-navy-700 font-semibold text-sm rounded-lg hover:bg-navy-50 transition-colors"
+                    >
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                      </svg>
+                      {t("Invitation (PDF)", "Invitation (PDF)")}
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Mission Day — 3 novembre 2026 */}
+            <div className="bg-white rounded-card border border-beige-200 shadow-sm overflow-hidden">
+              <div className="p-8 md:p-10">
+                <div className="flex flex-wrap items-center gap-3 mb-4">
+                  <span className="inline-flex items-center gap-2 px-3 py-1 bg-orange-50 text-orange-600 rounded-full text-sm font-medium">
+                    <span className="w-2 h-2 bg-orange-500 rounded-full" />
+                    {t("Congrès", "Congress")}
+                  </span>
+                  <span className="text-xs text-navy-700">
+                    {t("3 novembre 2026", "3 November 2026")}
+                  </span>
+                </div>
+                <h3 className="text-xl md:text-2xl font-bold text-navy-800 mb-1">
+                  Mission Day — {t("3e Congrès des sociétés à mission", "3rd Congress of Purpose-Driven Companies")}
+                </h3>
+                <p className="text-base font-semibold text-rose-600 mb-4 italic">
+                  {t("Le temps des choix", "The time for choices")}
+                </p>
+                <p className="text-navy-700 leading-relaxed mb-6">
+                  {t(
+                    "L’équipe Société à Mission Europe est intervenue lors du Mission Day, organisé par la Communauté des entreprises à mission au Beffroi de Montrouge. Sarah Vandenbroucke a présenté un état des lieux de l’entreprise à mission en Europe dans le panel « L’Europe, premier continent à mission ? », montrant comment un même mouvement se dessine derrière la diversité des termes et cadres juridiques nationaux. Alix Vanmeervenne a partagé la conviction d’une génération qui veut intégrer la mission à toutes les formations, « car pour changer l’entreprise de demain, il faut former autrement celles et ceux qui la font vivre aujourd’hui ». Xavier Bertrand, président de la Région Hauts-de-France, a expliqué pourquoi il a choisi de soutenir notre projet : parce qu’il croit aux entreprises qui « donnent un sens aux choses ».",
+                    "The Société à Mission Europe team spoke at Mission Day, organised by the Communauté des entreprises à mission at the Beffroi de Montrouge. Sarah Vandenbroucke presented an overview of purpose-driven companies across Europe in the panel 'Europe, the first purpose-driven continent?', showing how a common movement is emerging behind the diversity of terms and national legal frameworks. Alix Vanmeervenne shared the conviction of a generation that wants to embed purpose in all training, 'because to change tomorrow’s companies, we need to train differently those who run them today'. Xavier Bertrand, President of the Hauts-de-France Region, explained why he chose to support our project: because he believes in companies that 'give meaning to things'."
+                  )}
+                </p>
+
+                {/* Vidéos LinkedIn */}
+                <div className="grid sm:grid-cols-2 gap-4 mb-6">
+                  <a
+                    href="https://www.linkedin.com/posts/retour-sur-le-mission-day-de-la-communaut%C3%A9-ugcPost-7533152970637770753-gCF3"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-4 p-4 bg-gradient-to-r from-navy-50 to-rose-50 rounded-lg border border-beige-200 hover:shadow-md transition-all group"
+                  >
+                    <div className="shrink-0 w-12 h-12 bg-rose-600 rounded-full flex items-center justify-center group-hover:bg-rose-700 transition-colors">
+                      <svg className="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </div>
+                    <div className="min-w-0">
+                      <p className="font-semibold text-navy-800 text-sm leading-tight">
+                        {t("Interventions de Sarah & Alix", "Sarah & Alix’s talks")}
+                      </p>
+                      <p className="text-navy-500 text-xs mt-0.5">{t("Vidéo LinkedIn · 2 min", "LinkedIn video · 2 min")}</p>
+                    </div>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/posts/retour-sur-le-mission-day-de-la-communaut%C3%A9-ugcPost-7529568406606376960-namc"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-4 p-4 bg-gradient-to-r from-navy-50 to-orange-50 rounded-lg border border-beige-200 hover:shadow-md transition-all group"
+                  >
+                    <div className="shrink-0 w-12 h-12 bg-navy-800 rounded-full flex items-center justify-center group-hover:bg-navy-900 transition-colors">
+                      <svg className="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z" />
+                      </svg>
+                    </div>
+                    <div className="min-w-0">
+                      <p className="font-semibold text-navy-800 text-sm leading-tight">
+                        {t("Xavier Bertrand soutient le projet", "Xavier Bertrand supports the project")}
+                      </p>
+                      <p className="text-navy-500 text-xs mt-0.5">{t("Vidéo LinkedIn", "LinkedIn video")}</p>
+                    </div>
+                  </a>
+                </div>
+
+                <div className="flex flex-wrap gap-3">
+                  <a
+                    href="https://entreprisesamission.org/agenda/3eme-congres-des-entreprises-a-mission-mission-day-le-temps-des-choix/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 px-4 py-2 border border-navy-200 text-navy-700 font-semibold text-sm rounded-lg hover:bg-navy-50 transition-colors"
+                  >
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                    </svg>
+                    {t("Programme du Mission Day", "Mission Day programme")}
+                  </a>
+                </div>
+              </div>
+            </div>
+
             {/* Summer School — 25-26 juin 2026 */}
             <Link
               href="/evenements/summer-school-juin-2026/"
