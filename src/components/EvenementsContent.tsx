@@ -48,7 +48,10 @@ export default function EvenementsContent() {
 
           <div className="space-y-8">
             {/* Research Seminar — 20 novembre 2026 */}
-            <div className="bg-white rounded-card border border-beige-200 shadow-sm overflow-hidden">
+            <Link
+              href="/evenements/research-seminar-nov-2026/"
+              className="block bg-white rounded-card border border-beige-200 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden group"
+            >
               <div className="grid lg:grid-cols-2">
                 <div className="relative h-64 lg:h-auto">
                   <Image
@@ -58,10 +61,10 @@ export default function EvenementsContent() {
                       "The team in front of Mines Paris – PSL at the Research Seminar, 20 November 2026"
                     )}
                     fill
-                    className="object-cover"
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                 </div>
-                <div className="p-8 md:p-10">
+                <div className="p-8 md:p-10 flex flex-col justify-center">
                   <div className="flex flex-wrap items-center gap-3 mb-4">
                     <span className="inline-flex items-center gap-2 px-3 py-1 bg-navy-50 text-navy-600 rounded-full text-sm font-medium">
                       <span className="w-2 h-2 bg-navy-500 rounded-full" />
@@ -71,7 +74,7 @@ export default function EvenementsContent() {
                       {t("20 novembre 2026", "20 November 2026")}
                     </span>
                   </div>
-                  <h3 className="text-xl md:text-2xl font-bold text-navy-800 mb-1">
+                  <h3 className="text-xl md:text-2xl font-bold text-navy-800 mb-1 group-hover:text-rose-600 transition-colors">
                     Research Seminar — Société à Mission Europe
                   </h3>
                   <p className="text-base font-semibold text-rose-600 mb-4 italic">
@@ -86,133 +89,64 @@ export default function EvenementsContent() {
                       "Research seminar organised in collaboration with the Chair ‘Theory of the Firm. Governance Models and Collective Creation’ (Mines Paris – PSL). Kevin Levillain and Blanche Segrestin presented the current state of their research on how sociétés à mission operate, their effects, and the conditions under which they are effective."
                     )}
                   </p>
-                  <div className="flex flex-wrap gap-3">
-                    <a
-                      href="/documents/seminar-recap-mines-paris-nov-2026.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 bg-navy-800 text-white font-semibold text-sm rounded-lg hover:bg-navy-900 transition-colors"
-                    >
-                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                      </svg>
-                      {t("Récapitulatif du séminaire (PDF)", "Seminar recap (PDF)")}
-                    </a>
-                    <a
-                      href="https://www.linkedin.com/posts/soci%C3%A9t%C3%A9-%C3%A0-mission-europe_last-friday-the-european-research-group-activity-7531292296638742529-ZNZA"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 bg-[#0A66C2] text-white font-semibold text-sm rounded-lg hover:bg-[#004182] transition-colors"
-                    >
-                      <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
-                      </svg>
-                      {t("Voir le post LinkedIn", "See the LinkedIn post")}
-                    </a>
-                    <a
-                      href="/documents/invitation-seminar-20-nov-2026.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 px-4 py-2 border border-navy-200 text-navy-700 font-semibold text-sm rounded-lg hover:bg-navy-50 transition-colors"
-                    >
-                      <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-                      </svg>
-                      {t("Invitation (PDF)", "Invitation (PDF)")}
-                    </a>
-                  </div>
+                  <span className="inline-flex items-center gap-2 text-rose-600 font-semibold text-sm group-hover:gap-3 transition-all">
+                    {t("Voir le programme et les photos", "See the programme and photos")}
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                  </span>
                 </div>
               </div>
-            </div>
+            </Link>
 
             {/* Mission Day — 3 novembre 2026 */}
-            <div className="bg-white rounded-card border border-beige-200 shadow-sm overflow-hidden">
-              <div className="p-8 md:p-10">
-                <div className="flex flex-wrap items-center gap-3 mb-4">
-                  <span className="inline-flex items-center gap-2 px-3 py-1 bg-orange-50 text-orange-600 rounded-full text-sm font-medium">
-                    <span className="w-2 h-2 bg-orange-500 rounded-full" />
-                    {t("Congrès", "Congress")}
-                  </span>
-                  <span className="text-xs text-navy-700">
-                    {t("3 novembre 2026", "3 November 2026")}
-                  </span>
-                </div>
-                <h3 className="text-xl md:text-2xl font-bold text-navy-800 mb-1">
-                  Mission Day — {t("3e Congrès des sociétés à mission", "3rd Congress of Purpose-Driven Companies")}
-                </h3>
-                <p className="text-base font-semibold text-rose-600 mb-4 italic">
-                  {t("Le temps des choix", "The time for choices")}
-                </p>
-                <p className="text-navy-700 leading-relaxed mb-6">
-                  {t(
-                    "L’équipe Société à Mission Europe est intervenue lors du Mission Day, organisé par la Communauté des entreprises à mission au Beffroi de Montrouge. Sarah Vandenbroucke a présenté un état des lieux de l’entreprise à mission en Europe dans le panel « L’Europe, premier continent à mission ? », montrant comment un même mouvement se dessine derrière la diversité des termes et cadres juridiques nationaux. Alix Vanmeervenne a partagé la conviction d’une génération qui veut intégrer la mission à toutes les formations, « car pour changer l’entreprise de demain, il faut former autrement celles et ceux qui la font vivre aujourd’hui ». Xavier Bertrand, président de la Région Hauts-de-France, a expliqué pourquoi il a choisi de soutenir notre projet : parce qu’il croit aux entreprises qui « donnent un sens aux choses ».",
-                    "The Société à Mission Europe team spoke at Mission Day, organised by the Communauté des entreprises à mission at the Beffroi de Montrouge. Sarah Vandenbroucke presented an overview of purpose-driven companies across Europe in the panel 'Europe, the first purpose-driven continent?', showing how a common movement is emerging behind the diversity of terms and national legal frameworks. Alix Vanmeervenne shared the conviction of a generation that wants to embed purpose in all training, 'because to change tomorrow’s companies, we need to train differently those who run them today'. Xavier Bertrand, President of the Hauts-de-France Region, explained why he chose to support our project: because he believes in companies that 'give meaning to things'."
-                  )}
-                </p>
-
-                {/* Photos & Vidéo Mission Day */}
-                <div className="mb-6">
-                  <img
+            <Link
+              href="/evenements/mission-day-nov-2026/"
+              className="block bg-white rounded-card border border-beige-200 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden group"
+            >
+              <div className="grid lg:grid-cols-2">
+                <div className="relative h-64 lg:h-auto">
+                  <Image
                     src="/images/evenements/mission-day-panel-europe.jpg"
-                    alt={t("Panel « L'Europe, premier continent à mission ? » au Mission Day", "Panel 'Europe, the first purpose-driven continent?' at Mission Day")}
-                    className="w-full rounded-lg shadow-sm mb-2"
+                    alt={t(
+                      "Panel « L’Europe, premier continent à mission ? » au Mission Day",
+                      "Panel ‘Europe, the first purpose-driven continent?’ at Mission Day"
+                    )}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <p className="text-xs text-navy-500 mb-6 text-center italic">
-                    {t("Panel « L'Europe, premier continent à mission ? »", "Panel 'Europe, the first purpose-driven continent?'")}
-                  </p>
                 </div>
-                <div className="mb-6">
-                  <img
-                    src="/images/evenements/mission-day-emery-sarah.jpg"
-                    alt={t("Emery Jacquillat et Sarah Vandenbroucke au Mission Day", "Emery Jacquillat and Sarah Vandenbroucke at Mission Day")}
-                    className="w-full max-w-lg mx-auto rounded-lg shadow-sm"
-                  />
-                  <p className="text-xs text-navy-500 mt-2 mb-6 text-center italic">
-                    {t("Emery Jacquillat et Sarah Vandenbroucke", "Emery Jacquillat and Sarah Vandenbroucke")}
-                  </p>
-                </div>
-                <div className="grid md:grid-cols-2 gap-6 mb-6">
-                  <div>
-                    <video
-                      controls
-                      preload="metadata"
-                      className="w-full rounded-lg shadow-sm"
-                    >
-                      <source src="/videos/mission-day-sarah-alix.mp4" type="video/mp4" />
-                    </video>
-                    <p className="text-xs text-navy-500 mt-2 text-center italic">
-                      {t("Interventions de Sarah & Alix", "Sarah & Alix's talks")}
-                    </p>
+                <div className="p-8 md:p-10 flex flex-col justify-center">
+                  <div className="flex flex-wrap items-center gap-3 mb-4">
+                    <span className="inline-flex items-center gap-2 px-3 py-1 bg-orange-50 text-orange-600 rounded-full text-sm font-medium">
+                      <span className="w-2 h-2 bg-orange-500 rounded-full" />
+                      {t("Congrès", "Congress")}
+                    </span>
+                    <span className="text-xs text-navy-700">
+                      {t("3 novembre 2026", "3 November 2026")}
+                    </span>
                   </div>
-                  <div>
-                    <video
-                      controls
-                      preload="metadata"
-                      className="w-full rounded-lg shadow-sm"
-                    >
-                      <source src="/videos/mission-day-xavier-bertrand.mp4" type="video/mp4" />
-                    </video>
-                    <p className="text-xs text-navy-500 mt-2 text-center italic">
-                      {t("Xavier Bertrand soutient le projet", "Xavier Bertrand supports the project")}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="flex flex-wrap gap-3">
-                  <a
-                    href="https://entreprisesamission.org/agenda/3eme-congres-des-entreprises-a-mission-mission-day-le-temps-des-choix/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 px-4 py-2 border border-navy-200 text-navy-700 font-semibold text-sm rounded-lg hover:bg-navy-50 transition-colors"
-                  >
-                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  <h3 className="text-xl md:text-2xl font-bold text-navy-800 mb-1 group-hover:text-rose-600 transition-colors">
+                    Mission Day — {t("3e Congrès des sociétés à mission", "3rd Congress of Purpose-Driven Companies")}
+                  </h3>
+                  <p className="text-base font-semibold text-rose-600 mb-4 italic">
+                    {t("Le temps des choix", "The time for choices")}
+                  </p>
+                  <p className="text-navy-700 leading-relaxed mb-6">
+                    {t(
+                      "L’équipe Société à Mission Europe est intervenue lors du Mission Day au Beffroi de Montrouge. Sarah Vandenbroucke a présenté l’entreprise à mission en Europe, Alix Vanmeervenne a partagé la conviction d’une génération engagée, et Xavier Bertrand a expliqué son soutien au projet.",
+                      "The Société à Mission Europe team spoke at Mission Day at the Beffroi de Montrouge. Sarah Vandenbroucke presented purpose-driven companies across Europe, Alix Vanmeervenne shared her generation’s commitment, and Xavier Bertrand explained his support for the project."
+                    )}
+                  </p>
+                  <span className="inline-flex items-center gap-2 text-rose-600 font-semibold text-sm group-hover:gap-3 transition-all">
+                    {t("Voir le programme et les photos", "See the programme and photos")}
+                    <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
                     </svg>
-                    {t("Programme du Mission Day", "Mission Day programme")}
-                  </a>
+                  </span>
                 </div>
               </div>
-            </div>
+            </Link>
 
             {/* Summer School — 25-26 juin 2026 */}
             <Link

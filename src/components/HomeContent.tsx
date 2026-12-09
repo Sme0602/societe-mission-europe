@@ -263,7 +263,7 @@ export default function HomeContent() {
                 controls
                 preload="metadata"
                 className="w-full rounded-xl border border-white/20 shadow-lg"
-                poster=""
+                poster="/images/evenements/xb-video-poster.jpg"
               >
                 <source src="/videos/mission-day-xavier-bertrand.mp4" type="video/mp4" />
               </video>
