@@ -258,22 +258,16 @@ export default function HomeContent() {
                 )}
               </p>
             </div>
-            <a
-              href="https://www.linkedin.com/posts/retour-sur-le-mission-day-de-la-communaut%C3%A9-ugcPost-7529568406606376960-namc"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="shrink-0 flex items-center gap-4 px-6 py-4 bg-white/10 backdrop-blur rounded-xl border border-white/20 hover:bg-white/20 transition-all group"
-            >
-              <div className="w-14 h-14 bg-rose-600 rounded-full flex items-center justify-center group-hover:bg-rose-500 transition-colors shadow-lg">
-                <svg className="w-6 h-6 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
-                  <path d="M8 5v14l11-7z" />
-                </svg>
-              </div>
-              <div>
-                <p className="font-bold text-white text-sm">{t("Voir la vidéo", "Watch the video")}</p>
-                <p className="text-beige-300 text-xs mt-0.5">LinkedIn</p>
-              </div>
-            </a>
+            <div className="shrink-0 w-full md:w-[400px]">
+              <video
+                controls
+                preload="metadata"
+                className="w-full rounded-xl border border-white/20 shadow-lg"
+                poster=""
+              >
+                <source src="/videos/mission-day-xavier-bertrand.mp4" type="video/mp4" />
+              </video>
+            </div>
           </div>
         </div>
       </section>

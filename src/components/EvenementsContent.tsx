@@ -150,44 +150,52 @@ export default function EvenementsContent() {
                   )}
                 </p>
 
-                {/* Vidéos LinkedIn */}
-                <div className="grid sm:grid-cols-2 gap-4 mb-6">
-                  <a
-                    href="https://www.linkedin.com/posts/retour-sur-le-mission-day-de-la-communaut%C3%A9-ugcPost-7533152970637770753-gCF3"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-4 bg-gradient-to-r from-navy-50 to-rose-50 rounded-lg border border-beige-200 hover:shadow-md transition-all group"
-                  >
-                    <div className="shrink-0 w-12 h-12 bg-rose-600 rounded-full flex items-center justify-center group-hover:bg-rose-700 transition-colors">
-                      <svg className="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M8 5v14l11-7z" />
-                      </svg>
-                    </div>
-                    <div className="min-w-0">
-                      <p className="font-semibold text-navy-800 text-sm leading-tight">
-                        {t("Interventions de Sarah & Alix", "Sarah & Alix’s talks")}
-                      </p>
-                      <p className="text-navy-500 text-xs mt-0.5">{t("Vidéo LinkedIn · 2 min", "LinkedIn video · 2 min")}</p>
-                    </div>
-                  </a>
-                  <a
-                    href="https://www.linkedin.com/posts/retour-sur-le-mission-day-de-la-communaut%C3%A9-ugcPost-7529568406606376960-namc"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="flex items-center gap-4 p-4 bg-gradient-to-r from-navy-50 to-orange-50 rounded-lg border border-beige-200 hover:shadow-md transition-all group"
-                  >
-                    <div className="shrink-0 w-12 h-12 bg-navy-800 rounded-full flex items-center justify-center group-hover:bg-navy-900 transition-colors">
-                      <svg className="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M8 5v14l11-7z" />
-                      </svg>
-                    </div>
-                    <div className="min-w-0">
-                      <p className="font-semibold text-navy-800 text-sm leading-tight">
-                        {t("Xavier Bertrand soutient le projet", "Xavier Bertrand supports the project")}
-                      </p>
-                      <p className="text-navy-500 text-xs mt-0.5">{t("Vidéo LinkedIn", "LinkedIn video")}</p>
-                    </div>
-                  </a>
+                {/* Photos & Vidéo Mission Day */}
+                <div className="mb-6">
+                  <img
+                    src="/images/evenements/mission-day-panel-europe.jpg"
+                    alt={t("Panel « L'Europe, premier continent à mission ? » au Mission Day", "Panel 'Europe, the first purpose-driven continent?' at Mission Day")}
+                    className="w-full rounded-lg shadow-sm mb-2"
+                  />
+                  <p className="text-xs text-navy-500 mb-6 text-center italic">
+                    {t("Panel « L'Europe, premier continent à mission ? »", "Panel 'Europe, the first purpose-driven continent?'")}
+                  </p>
+                </div>
+                <div className="mb-6">
+                  <img
+                    src="/images/evenements/mission-day-emery-sarah.jpg"
+                    alt={t("Emery Jacquillat et Sarah Vandenbroucke au Mission Day", "Emery Jacquillat and Sarah Vandenbroucke at Mission Day")}
+                    className="w-full max-w-lg mx-auto rounded-lg shadow-sm"
+                  />
+                  <p className="text-xs text-navy-500 mt-2 mb-6 text-center italic">
+                    {t("Emery Jacquillat et Sarah Vandenbroucke", "Emery Jacquillat and Sarah Vandenbroucke")}
+                  </p>
+                </div>
+                <div className="grid md:grid-cols-2 gap-6 mb-6">
+                  <div>
+                    <video
+                      controls
+                      preload="metadata"
+                      className="w-full rounded-lg shadow-sm"
+                    >
+                      <source src="/videos/mission-day-sarah-alix.mp4" type="video/mp4" />
+                    </video>
+                    <p className="text-xs text-navy-500 mt-2 text-center italic">
+                      {t("Interventions de Sarah & Alix", "Sarah & Alix's talks")}
+                    </p>
+                  </div>
+                  <div>
+                    <video
+                      controls
+                      preload="metadata"
+                      className="w-full rounded-lg shadow-sm"
+                    >
+                      <source src="/videos/mission-day-xavier-bertrand.mp4" type="video/mp4" />
+                    </video>
+                    <p className="text-xs text-navy-500 mt-2 text-center italic">
+                      {t("Xavier Bertrand soutient le projet", "Xavier Bertrand supports the project")}
+                    </p>
+                  </div>
                 </div>
 
                 <div className="flex flex-wrap gap-3">
