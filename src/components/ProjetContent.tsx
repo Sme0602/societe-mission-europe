@@ -130,8 +130,8 @@ export default function ProjetContent() {
       date: "2026–2027",
       title: t("Premiers ouvrages & coordination des axes", "First publications & axis coordination"),
       desc: t(
-        "Lancement, rédaction et coordination des premiers ouvrages de chaque axe : « Les entreprises du nord, une histoire sociale singulière » (axe territorial), « La société à mission française : bilan et perspectives » (axe national), « Purpose-Driven Companies in Europe: Foundations, Models and Impact » (axe européen). Coordination des groupes de travail",
-        "Launch, writing and coordination of the first publications for each axis: ‘Les entreprises du nord, une histoire sociale singulière’ (territorial), ‘La société à mission française : bilan et perspectives’ (national), ‘Purpose-Driven Companies in Europe: Foundations, Models and Impact’ (European). Working group coordination"
+        "Lancement, rédaction et coordination des premiers ouvrages de chaque axe : « Les entreprises du nord, une histoire sociale singulière » (axe territorial), « La société à mission française : bilan et perspectives » (axe national), « Purpose-Driven Companies in Europe » (axe européen). Coordination des groupes de travail",
+        "Launch, writing and coordination of the first publications for each axis: ‘Les entreprises du nord, une histoire sociale singulière’ (territorial), ‘La société à mission française : bilan et perspectives’ (national), ‘Purpose-Driven Companies in Europe’ (European). Working group coordination"
       ),
     },
     {

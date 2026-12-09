@@ -587,9 +587,9 @@ function EuropeTab() {
                 </h3>
                 <div className="space-y-2">
                   <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center text-xs font-bold">MC</div>
+                    <div className="w-8 h-8 rounded-full bg-rose-600 text-white flex items-center justify-center text-xs font-bold">SV</div>
                     <div>
-                      <p className="text-navy-800 font-medium text-sm">Matthieu Caron</p>
+                      <p className="text-navy-800 font-medium text-sm">Sarah Vandenbroucke</p>
                       <p className="text-navy-600 text-xs">UPHF</p>
                     </div>
                   </div>
@@ -606,38 +606,67 @@ function EuropeTab() {
                 <img src="/images/map-europe.png" alt="Europe" className="w-full max-w-[220px] h-auto opacity-80" />
               </div>
 
-              {/* Ouvrages */}
+              {/* Ouvrage PDC in Europe */}
               <div className="bg-blue-50 rounded-card p-8 border border-blue-100">
                 <h3 className="font-bold text-navy-800 mb-4 text-lg flex items-center gap-2">
                   <svg className="w-5 h-5 text-navy-800" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
                   </svg>
-                  {t("Ouvrages prévus", "Planned Publications")}
+                  {t("Ouvrage collectif", "Collective Volume")}
                 </h3>
-                <div className="space-y-4">
-                  <div className="flex items-start gap-3">
-                    <div className="w-7 h-7 bg-navy-800 text-white rounded-lg flex items-center justify-center text-xs font-bold shrink-0">5</div>
-                    <div>
-                      <p className="text-navy-700 text-sm leading-relaxed">
+                <p className="text-lg font-bold text-navy-800 italic mb-2">Purpose-Driven Companies in Europe</p>
+                <p className="text-navy-500 text-xs mb-4">
+                  {t(
+                    "Ouvrage collectif à paraître chez Springer · Éditrice : Sarah Vandenbroucke · Publication prévue : décembre 2027",
+                    "Collective volume to be published by Springer · Editor: Sarah Vandenbroucke · Expected publication: December 2027"
+                  )}
+                </p>
+                <p className="text-navy-700 text-sm leading-relaxed mb-4">
+                  {t(
+                    "Quel rôle joue le droit dans l'intégration d'une finalité au-delà du profit dans les entreprises ? Cet ouvrage étudie les expressions juridiques de la purpose-driven company à travers une vingtaine de juridictions européennes. Il réunit des contributions de chercheurs en droit, management, philosophie et histoire des entreprises, et s'adresse aux universitaires en droit des sociétés et gouvernance, aux chercheurs en management, ainsi qu'aux décideurs européens et nationaux.",
+                    "What role does law play in integrating purpose beyond profit into companies? This volume studies the legal expressions of the purpose-driven company across some twenty European jurisdictions. It brings together contributions from researchers in law, management, philosophy and business history, and is aimed at company-law and corporate-governance scholars, management researchers, and EU and national policy-makers."
+                  )}
+                </p>
+                <div className="space-y-2 mb-4">
+                  <p className="text-navy-800 font-semibold text-sm">{t("Structure", "Structure")}</p>
+                  <div className="grid gap-2">
+                    <div className="flex items-start gap-2 text-sm">
+                      <span className="text-navy-800 font-bold shrink-0">I.</span>
+                      <span className="text-navy-700">
                         {t(
-                          "Purpose-Driven Companies in Europe: Foundations, Models and Impact",
-                          "Purpose-Driven Companies in Europe: Foundations, Models and Impact"
+                          "Réflexions théoriques sur l'intégration de la finalité dans le droit (de ratione)",
+                          "Theoretical reflections on integrating purpose in law (de ratione)"
                         )}
-                      </p>
+                      </span>
                     </div>
-                  </div>
-                  <div className="flex items-start gap-3">
-                    <div className="w-7 h-7 bg-navy-800 text-white rounded-lg flex items-center justify-center text-xs font-bold shrink-0">6</div>
-                    <div>
-                      <p className="text-navy-700 text-sm leading-relaxed">
-                        Towards a European purpose-driven company
-                      </p>
-                      <p className="text-navy-500 text-xs italic mt-1">
-                        {t("(Penser la société à mission européenne)", "(Thinking the European société à mission)")}
-                      </p>
+                    <div className="flex items-start gap-2 text-sm">
+                      <span className="text-navy-800 font-bold shrink-0">II.</span>
+                      <span className="text-navy-700">
+                        {t(
+                          "Ce que dit le droit sur la finalité (de jure)",
+                          "What the law says about purpose (de jure)"
+                        )}
+                      </span>
+                    </div>
+                    <div className="flex items-start gap-2 text-sm">
+                      <span className="text-navy-800 font-bold shrink-0">III.</span>
+                      <span className="text-navy-700">
+                        {t(
+                          "L'impact de la régulation de la finalité (de facto)",
+                          "The impact of regulating purpose (de facto)"
+                        )}
+                      </span>
                     </div>
                   </div>
                 </div>
+              </div>
+
+              {/* Ouvrage 2 */}
+              <div className="bg-blue-50/50 rounded-card p-6 border border-blue-100">
+                <p className="text-navy-800 font-semibold text-sm italic mb-1">Towards a European purpose-driven company</p>
+                <p className="text-navy-500 text-xs italic">
+                  {t("(Penser la société à mission européenne)", "(Thinking the European société à mission)")}
+                </p>
               </div>
 
               {/* Études */}
