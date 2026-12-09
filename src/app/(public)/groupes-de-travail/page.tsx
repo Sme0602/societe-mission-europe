@@ -621,10 +621,16 @@ function EuropeTab() {
                     "Collective volume to be published by Springer · Editor: Sarah Vandenbroucke · Expected publication: December 2027"
                   )}
                 </p>
+                <p className="text-navy-700 text-sm leading-relaxed mb-3">
+                  {t(
+                    "La société à mission en France, la Società Benefit en Italie, la sociedad de beneficio e interés común en Espagne, la steward-ownership aux Pays-Bas et en Allemagne, les fondations d'entreprise au Danemark et en Suède : partout en Europe, le droit cherche à intégrer une finalité au-delà du profit dans la gouvernance des entreprises — mais chaque pays le fait à sa manière, à partir de ses propres héritages juridiques, culturels et économiques.",
+                    "The société à mission in France, the Società Benefit in Italy, the sociedad de beneficio e interés común in Spain, steward-ownership in the Netherlands and Germany, enterprise foundations in Denmark and Sweden: across Europe, the law is seeking to integrate a purpose beyond profit into corporate governance — but each country does it in its own way, drawing on its own legal, cultural and economic heritage."
+                  )}
+                </p>
                 <p className="text-navy-700 text-sm leading-relaxed mb-4">
                   {t(
-                    "De la société à mission française à la Società Benefit italienne, de la steward-ownership néerlandaise aux modèles scandinaves : partout en Europe, le droit intègre — ou tente d'intégrer — une finalité au-delà du profit dans la gouvernance des entreprises. Plus de vingt chercheurs issus de plusieurs pays de l'Union proposent, en plus de vingt chapitres, une analyse croisée de leurs droits nationaux : comment ces héritages juridiques, culturels et économiques ont façonné des voies propres pour ancrer le purpose dans le droit, et pourquoi. L'ambition de cet ouvrage est de réunir, pour la première fois, l'ensemble de ce qui existe dans l'Union européenne sur l'entreprise à finalité — un panorama inédit, du Nord au Sud de l'Europe, de la France au-delà.",
-                    "From the French société à mission to the Italian Società Benefit, from Dutch steward-ownership to Scandinavian models: across Europe, the law is integrating — or attempting to integrate — a purpose beyond profit into corporate governance. More than twenty researchers from several EU countries offer, in over twenty chapters, a cross-cutting analysis of their national legal systems: how their legal, cultural and economic heritage has shaped distinct pathways for embedding purpose in law, and why. This volume aims to bring together, for the first time, everything that exists in the European Union on purpose-driven companies — an unprecedented panorama, from Northern to Southern Europe, from France and beyond."
+                    "Plus de vingt chercheurs — juristes, philosophes, historiens de l'entreprise, spécialistes du management — issus de plus d'une dizaine de pays de l'Union proposent, en vingt chapitres, une analyse croisée de leurs droits nationaux. L'ambition : réunir pour la première fois l'ensemble de ce qui existe dans l'Union européenne sur l'entreprise à finalité. Comprendre comment et pourquoi ces modèles sont apparus, ce que le droit permet là où il n'existe pas de statut dédié, et ce que ces dispositifs changent en pratique. Un panorama inédit, de la France à l'Irlande, du Portugal aux pays nordiques, de la Bosnie-Herzégovine à la Belgique.",
+                    "More than twenty researchers — legal scholars, philosophers, business historians, management specialists — from over ten EU countries offer, in twenty chapters, a cross-cutting analysis of their national legal systems. The ambition: to bring together for the first time everything that exists in the European Union on purpose-driven companies. To understand how and why these models emerged, what the law allows where no dedicated status exists, and what these frameworks change in practice. An unprecedented panorama, from France to Ireland, from Portugal to the Nordic countries, from Bosnia-Herzegovina to Belgium."
                   )}
                 </p>
                 <div className="space-y-2 mb-4">
@@ -634,8 +640,8 @@ function EuropeTab() {
                       <span className="text-navy-800 font-bold shrink-0">I.</span>
                       <span className="text-navy-700">
                         {t(
-                          "Réflexions théoriques sur l'intégration de la finalité dans le droit (de ratione)",
-                          "Theoretical reflections on integrating purpose in law (de ratione)"
+                          "De ratione — Réflexions théoriques : que signifie le purpose, pourquoi le droit s'en saisit, et que devrait-il en dire ?",
+                          "De ratione — Theoretical reflections: what does purpose mean, why is law taking it up, and what should law say about it?"
                         )}
                       </span>
                     </div>
@@ -643,8 +649,8 @@ function EuropeTab() {
                       <span className="text-navy-800 font-bold shrink-0">II.</span>
                       <span className="text-navy-700">
                         {t(
-                          "Ce que dit le droit sur la finalité (de jure)",
-                          "What the law says about purpose (de jure)"
+                          "De jure — Ce que dit le droit : statuts dédiés, droit commun des sociétés et modèles de propriété à travers l'Europe",
+                          "De jure — What the law says: dedicated statuses, ordinary company law and ownership models across Europe"
                         )}
                       </span>
                     </div>
@@ -652,8 +658,8 @@ function EuropeTab() {
                       <span className="text-navy-800 font-bold shrink-0">III.</span>
                       <span className="text-navy-700">
                         {t(
-                          "L'impact de la régulation de la finalité (de facto)",
-                          "The impact of regulating purpose (de facto)"
+                          "De facto — L'impact en pratique : pourquoi les entreprises adoptent ces modèles, et qu'est-ce que ça change ?",
+                          "De facto — The impact in practice: why do companies adopt these models, and what does it change?"
                         )}
                       </span>
                     </div>
