@@ -553,7 +553,7 @@ function FranceTab() {
 /* ─────────────────────── Europe Tab ─────────────────────── */
 
 function EuropeTab() {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
 
   return (
     <>
@@ -621,18 +621,20 @@ function EuropeTab() {
                     "Collective volume to be published by Springer · Editor: Sarah Vandenbroucke · Expected publication: December 2027"
                   )}
                 </p>
-                <p className="text-navy-700 text-sm leading-relaxed mb-3">
-                  {t(
-                    "La société à mission en France, la Società Benefit en Italie, la sociedad de beneficio e interés común en Espagne, la steward-ownership aux Pays-Bas et en Allemagne, les fondations d'entreprise au Danemark et en Suède : partout en Europe, le droit cherche à intégrer une finalité au-delà du profit dans la gouvernance des entreprises — mais chaque pays le fait à sa manière, à partir de ses propres héritages juridiques, culturels et économiques.",
-                    "The société à mission in France, the Società Benefit in Italy, the sociedad de beneficio e interés común in Spain, steward-ownership in the Netherlands and Germany, enterprise foundations in Denmark and Sweden: across Europe, the law is seeking to integrate a purpose beyond profit into corporate governance — but each country does it in its own way, drawing on its own legal, cultural and economic heritage."
+                <div className="text-navy-700 text-sm leading-relaxed mb-3">
+                  {lang === "fr" ? (
+                    <p>La <em>société à mission</em> en France, la <em>Società Benefit</em> en Italie, la <em>sociedad de beneficio e interés común</em> en Espagne, la <em>steward-ownership</em> aux Pays-Bas et en Allemagne, les fondations d&apos;entreprise au Danemark et en Suède : partout en Europe, le droit cherche à intégrer une finalité — ou un <em>purpose</em> comme le nomme cet ouvrage — au-delà du profit dans la gouvernance des entreprises. Ce que l&apos;ouvrage démontre : chaque pays le fait à sa manière, à partir de ses propres héritages juridiques, culturels et économiques.</p>
+                  ) : (
+                    <p>The <em>société à mission</em> in France, the <em>Società Benefit</em> in Italy, the <em>sociedad de beneficio e interés común</em> in Spain, <em>steward-ownership</em> in the Netherlands and Germany, enterprise foundations in Denmark and Sweden: across Europe, the law is seeking to integrate a purpose beyond profit into corporate governance. What the volume demonstrates: each country does it in its own way, drawing on its own legal, cultural and economic heritage.</p>
                   )}
-                </p>
-                <p className="text-navy-700 text-sm leading-relaxed mb-4">
-                  {t(
-                    "Plus de vingt chercheurs — juristes, philosophes, historiens de l'entreprise, spécialistes du management — issus de plus d'une dizaine de pays de l'Union proposent, en vingt chapitres, une analyse croisée de leurs droits nationaux. L'ambition : réunir pour la première fois l'ensemble de ce qui existe dans l'Union européenne sur l'entreprise à finalité. Comprendre comment et pourquoi ces modèles sont apparus, ce que le droit permet là où il n'existe pas de statut dédié, et ce que ces dispositifs changent en pratique. Un panorama inédit, de la France à l'Irlande, du Portugal aux pays nordiques, de la Bosnie-Herzégovine à la Belgique.",
-                    "More than twenty researchers — legal scholars, philosophers, business historians, management specialists — from over ten EU countries offer, in twenty chapters, a cross-cutting analysis of their national legal systems. The ambition: to bring together for the first time everything that exists in the European Union on purpose-driven companies. To understand how and why these models emerged, what the law allows where no dedicated status exists, and what these frameworks change in practice. An unprecedented panorama, from France to Ireland, from Portugal to the Nordic countries, from Bosnia-Herzegovina to Belgium."
+                </div>
+                <div className="text-navy-700 text-sm leading-relaxed mb-4">
+                  {lang === "fr" ? (
+                    <p>Plus de vingt chercheurs — juristes, philosophes, historiens de l&apos;entreprise, sciences de gestion — issus de plus d&apos;une dizaine de pays de l&apos;Union proposent une analyse croisée de leurs droits nationaux. L&apos;ambition : réunir pour la première fois l&apos;ensemble de ce qui existe dans l&apos;Union européenne sur la <em>purpose-driven company</em>. Comprendre comment et pourquoi ces modèles sont apparus, ce que le droit permet là où il n&apos;existe pas de statut dédié, et ce que ces dispositifs changent en pratique. Un panorama inédit, de la France à l&apos;Irlande, du Portugal aux pays nordiques, de la Bosnie-Herzégovine à la Belgique.</p>
+                  ) : (
+                    <p>More than twenty researchers — legal scholars, philosophers, business historians, management scientists — from over ten EU countries offer a cross-cutting analysis of their national legal systems. The ambition: to bring together for the first time everything that exists in the European Union on the <em>purpose-driven company</em>. To understand how and why these models emerged, what the law allows where no dedicated status exists, and what these frameworks change in practice. An unprecedented panorama, from France to Ireland, from Portugal to the Nordic countries, from Bosnia-Herzegovina to Belgium.</p>
                   )}
-                </p>
+                </div>
                 <div className="space-y-2 mb-4">
                   <p className="text-navy-800 font-semibold text-sm">{t("Structure", "Structure")}</p>
                   <div className="grid gap-2">
