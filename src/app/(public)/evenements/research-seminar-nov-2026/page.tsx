@@ -111,6 +111,22 @@ export default function ResearchSeminarPage() {
             </ol>
           </div>
 
+          {/* 4 questions visuelles */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/evenements/seminar-4-questions.png"
+            alt="Les quatre questions clés du séminaire : Defining the Mission, Controversial Activities, Status or Label, Public Policy"
+            className="w-full max-w-4xl mx-auto rounded-xl shadow-sm mb-12"
+          />
+
+          {/* Participants Zoom */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/evenements/seminar-zoom-participants.webp"
+            alt="Les participants du Research Seminar en visioconférence — Sarah Vandenbroucke, Blanche Segrestin, Kevin Levillain, Steen Thomsen, Florian Möslein, Stéphane Vernac, Carolina Cunha, et d'autres chercheurs européens"
+            className="w-full max-w-5xl mx-auto rounded-xl shadow-md mb-16"
+          />
+
           {/* PDF embed */}
           <h3 className="text-xl font-bold text-navy-800 mb-6">Récapitulatif du séminaire</h3>
           <div className="mb-16 rounded-xl overflow-hidden border border-navy-100 shadow-sm">
