@@ -15,15 +15,6 @@ export type NewsItem = {
 export const newsItems: NewsItem[] = [
   // --- Novembre 2026 ---
   {
-    type: "evenement",
-    date: "20 novembre 2026",
-    title: "Research Seminar — Sociétés à Mission en France : résultats de recherche et questions ouvertes",
-    url: "/evenements",
-    summary: "Séminaire de recherche à Mines Paris – PSL, organisé avec la Chaire « Théorie de l'entreprise » (Kevin Levillain & Blanche Segrestin). Format hybride : présentiel et en ligne.",
-    axis: "national",
-    milestone: "Mines Paris – PSL",
-  },
-  {
     type: "publication",
     date: "12 novembre 2026",
     title: "Entreprises à impact : l’Union européenne à la recherche d’un cadre commun",
@@ -31,6 +22,15 @@ export const newsItems: NewsItem[] = [
     summary: "Note de Sarah Vandenbroucke sur l’étude de la Commission européenne « Impact-driven businesses in the EU » (DG GROW, 2026). Première cartographie des entreprises à impact en Europe et perspectives d’un cadre de référence commun.",
     axis: "europe",
     milestone: "Institut Veblen",
+  },
+  {
+    type: "evenement",
+    date: "20 novembre 2026",
+    title: "Research Seminar — Sociétés à Mission en France : résultats de recherche et questions ouvertes",
+    url: "/evenements",
+    summary: "Séminaire de recherche à Mines Paris – PSL, organisé avec la Chaire « Théorie de l’entreprise » (Kevin Levillain & Blanche Segrestin). Format hybride : présentiel et en ligne.",
+    axis: "national",
+    milestone: "Mines Paris – PSL",
   },
   {
     type: "evenement",

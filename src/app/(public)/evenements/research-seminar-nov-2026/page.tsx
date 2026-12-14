@@ -122,7 +122,7 @@ export default function ResearchSeminarPage() {
           {/* Participants Zoom */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/evenements/seminar-zoom-participants.webp"
+            src="/images/evenements/seminar-zoom-participants.png"
             alt="Les participants du Research Seminar en visioconférence — Sarah Vandenbroucke, Blanche Segrestin, Kevin Levillain, Steen Thomsen, Florian Möslein, Stéphane Vernac, Carolina Cunha, et d'autres chercheurs européens"
             className="w-full max-w-5xl mx-auto rounded-xl shadow-md mb-16"
           />
