@@ -62,6 +62,17 @@ const pressArticles = [
   },
   {
     title:
+      "Les entreprises à mission, un modèle qui résiste au backlash",
+    source: "Novethic",
+    date: "2026-03-24",
+    url: "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/entreprise-a-mission-barometre-2026-developpement-strategique",
+    image: "https://www.novethic.fr/wp-content/uploads/2026/03/Les-entreprises-a-mission-continuent-leur-developpement-Photo-de-Imagine-Buddy-sur-Unsplash.jpg",
+    sourceLogo: "/logos/presse/novethic.jpg",
+    excerpt:
+      "À l'occasion du baromètre 2026 des entreprises à mission, Novethic fait le point sur un modèle qui progresse en France, avec près de 2 500 entreprises. L'article évoque le projet Société à Mission Europe, lancé en février par l'Université Polytechnique Hauts-de-France et l'Observatoire de l'éthique publique pour porter ce modèle au niveau européen.",
+  },
+  {
+    title:
       "Société à Mission : Et si les Hauts-de-France devenaient le Laboratoire d'une Révolution Entrepreneuriale Européenne",
     source: "UPHF / LARSH",
     date: "2026-03-04",

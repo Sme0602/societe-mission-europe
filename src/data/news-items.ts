@@ -257,6 +257,14 @@ export const newsItems: NewsItem[] = [
     milestone: "Mise en place du Conseil scientifique européen",
   },
   {
+    type: "presse",
+    date: "24 mars 2026",
+    title: "Novethic — Les entreprises à mission, un modèle qui résiste au backlash",
+    url: "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/entreprise-a-mission-barometre-2026-developpement-strategique",
+    summary: "À l'occasion du baromètre 2026 des entreprises à mission, Novethic fait le point sur un modèle qui progresse en France, avec près de 2 500 entreprises. L'article évoque le projet Société à Mission Europe, lancé en février par l'Université Polytechnique Hauts-de-France et l'Observatoire de l'éthique publique pour porter ce modèle au niveau européen.",
+    axis: "europe",
+  },
+  {
     type: "interne",
     date: "18 mars 2026",
     title: "Réunion avec Michael Ristaniemi — DG GROW, Commission européenne",
