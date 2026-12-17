@@ -28,7 +28,7 @@ export default function PartenairesContent() {
     { name: "EDHEC", fullName: "EDHEC Business School", category: t("Académique", "Academic"), logo: "/logos/edhec.svg", description: t("École de commerce contribuant par ses recherches en RSE.", "Business school contributing through its CSR research.") },
     { name: "SKEMA", fullName: "SKEMA Business School", category: t("Académique", "Academic"), logo: "/logos/skema.svg", description: t("Grande école de commerce internationale.", "International business school.") },
     { name: "Excelia", fullName: "Excelia Business School", category: t("Académique", "Academic"), logo: "/logos/excelia.svg", description: t("École de commerce engagée dans la transition responsable.", "Business school committed to the responsible transition.") },
-    { name: "ESSCA", fullName: "ESSCA School of Management", category: t("Académique", "Academic"), logo: "/logos/essca.png", description: t("École de management post-bac.", "Post-secondary management school.") },
+    { name: "ESSCA", fullName: t("Ecole de Management", "School of Management"), category: t("Académique", "Academic"), logo: "/logos/essca.webp", description: t("Triplement accréditée, implantée en France et à l'international.", "Triple-accredited, established in France and internationally.") },
 
     // Sciences Po et IEP
     { name: "Sciences Po Lille", fullName: "Sciences Po Lille", category: t("Académique", "Academic"), logo: "/logos/sciences-po-lille.png", description: t("Institut d'études politiques en politiques publiques européennes.", "Institute of political studies in European public policy.") },

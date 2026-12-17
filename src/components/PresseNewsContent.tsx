@@ -185,7 +185,7 @@ const pressArticles = [
     date: "2025-12-01",
     url: "https://www.essca.eu/app/uploads/2025/12/societe-a_mission_europeenne_projet_feder_20262029.pdf",
     image: null,
-    sourceLogo: "/logos/essca.png",
+    sourceLogo: "/logos/essca.webp",
     excerpt:
       "Document de présentation du projet FEDER « Société à Mission Européenne » couvrant la période 2026-2029, détaillant la structure, les objectifs et le financement du projet.",
   },
